@@ -41,11 +41,9 @@ into training insights in an interactive Streamlit dashboard.
 
 ## Why I built this
 
-I run, and I wanted more from my training data than Strava's built-in charts: how my weekly
+I'm prepping for my next ultra marathon, and I wanted more from my training data than Strava's built-in charts: how my weekly
 volume builds, how much time I really spend in each heart-rate zone, whether a week's load
-jumps too fast, and what recent efforts predict for race day. It was also a chance to build
-the full path myself, from an OAuth-protected API to a local database, tested metric code
-and an interactive dashboard.
+jumps too fast, and what recent efforts predict for race day.
 
 ## What it does
 
